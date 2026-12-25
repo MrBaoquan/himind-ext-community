@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "repository": "https://github.com/MrBaoquan/himind-extensions-ecc.git",
-  "distribution_id": "mrbaoquan/himind-extensions-ecc",
+  "repository": "https://github.com/MrBaoquan/himind-ext-community.git",
+  "distribution_id": "mrbaoquan/himind-ext-community",
   "channel": "beta",
   "catalog_id": "public",
   "default_distribution_targets": [
